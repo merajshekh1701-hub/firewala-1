@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firewala - Smart Security Solutions</title>
+
+  <style>
+    :root {
+      --primary: #ff4d4d;
+      --secondary: #ff884d;
+      --white: #fff;
+      --dark: #222;
+    }
+
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: var(--white);
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {padding: 2rem 1rem;}
+    header img {width: 90px; margin-bottom: 0.5rem;}
+    h1 {font-size: 1.9rem; margin-bottom: 0.3rem;}
+    p {font-size: 1rem; margin-bottom: 1rem;}
+
+    /* ===== Section Cards ===== */
+    .section {
+      background: var(--white);
+      color: var(--dark);
+      border-radius: 20px;
+      margin: 1.5rem auto;
+      padding: 2rem 1.5rem;
+      width: 90%;
+      max-width: 1000px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .section h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .services, .offers {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: #fafafa;
+      padding: 1rem;
+      border-radius: 12px;
+      transition: 0.3s;
+      border: 1px solid #eee;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {color: var(--primary); margin-bottom: 0.5rem;}
+    .card p {font-size: 0.95rem;}
+
+    /* ===== Offers ===== */
+    .offer-badge {
+      background: var(--primary);
+      color: var(--white);
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .countdown {
+      margin-top: 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* ===== Form ===== */
+    .form-container {
+      background: var(--white);
+      color: var(--dark);
+      width: 90%;
+      max-width: 420px;
+      margin: 2rem auto;
+      padding: 1.8rem;
+      border-radius: 1rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.6rem 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    input:focus, textarea:focus {border-color: var(--primary);}
+
+    button {
+      background: var(--primary);
+      color: var(--white);
+      width: 100%;
+      border: none;
+      padding: 0.9rem;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 0.4rem;
+    }
+
+    button:hover {background: #e63c3c; transform: translateY(-2px);}
+
+    .ticket-msg {
+      font-size: 0.95rem;
+      color: green;
+      display: none;
+      margin-top: 0.6rem;
+    }
+
+    .ticket-id {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    footer {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      padding: 1rem;
+    }
+
+    /* ===== Responsive ===== */
+    @media (min-width: 768px) {
+      .services, .offers {grid-template-columns: repeat(3, 1fr);}
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="https://thefirewala.com/assets/img/logo.png" alt="Firewala Logo" />
+    <h1>🔥 Firewala Smart Security</h1>
+    <p>Next-gen protection for your home & business</p>
+  </header>
+
+  <!-- ===== Services ===== -->
+  <section class="section">
+    <h2>Our Top Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Firewall Installation</h3>
+        <p>Secure your office network with professional-grade firewalls for complete protection.</p>
+      </div>
+      <div class="card">
+        <h3>Network Security Audit</h3>
+        <p>Identify weak points in your system and strengthen your data security with our experts.</p>
+      </div>
+      <div class="card">
+        <h3>24×7 Monitoring</h3>
+        <p>Real-time threat detection and instant alerts to prevent breaches and cyber-attacks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Offers + Countdown ===== -->
+  <section class="section">
+    <h2>🔥 Limited Time Offers</h2>
+    <div class="offers">
+      <div class="card">
+        <span class="offer-badge">Save 20%</span>
+        <h3>Business Security Package</h3>
+        <p>Complete setup for small offices — firewall + monitoring + support.</p>
+      </div>
+      <div class="card">
+        <span class="offer-badge">Free Audit</span>
+        <h3>Network Health Check</h3>
+        <p>Book a free audit worth ₹2,000 for your network security analysis.</p>
+      </div>
+      <div class="card">
+        <span class="offer-badge">Combo Deal</span>
+        <h3>Home + Office Setup</h3>
+        <p>Get both setups at a discounted rate with premium 1-year support.</p>
+      </div>
+    </div>
+
+    <div class="countdown" id="countdown">Offer ends in loading...</div>
+  </section>
+
+  <!-- ===== Lead Form ===== -->
+  <div class="form-container">
+    <h2>Get Your Free Quote</h2>
+    <form action="https://formsubmit.co/info.adwizdigitalindia@gmail.com" method="POST" onsubmit="return handleSubmit(event)">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <input type="text" name="phone" placeholder="Your Phone" required />
+      <textarea name="message" placeholder="Tell us your requirement..." required></textarea>
+
+      <input type="hidden" name="ticket_id" id="ticket_id" />
+      <input type="hidden" name="campaign" value="Facebook Ad - Oct 2025" />
+      <input type="hidden" name="_subject" value="🔥 New Firewala Ticket Generated" />
+      <input type="hidden" name="_next" value="https://thefirewala.com/thank-you.html" />
+
+      <button type="submit">Generate Ticket</button>
+    </form>
+
+    <p class="ticket-msg" id="ticket-msg">
+      ✅ Ticket generated successfully!<br />
+      Your Ticket ID: <span class="ticket-id" id="ticket-id"></span>
+    </p>
+  </div>
+
+  <footer>© 2025 Firewala | Smart Security Solutions</footer>
+
+  <script>
+    // ===== Countdown Timer =====
+    const countdownEl = document.getElementById('countdown');
+    const endTime = new Date();
+    endTime.setDate(endTime.getDate() + 2); // Offer ends in 2 days
+
+    function updateCountdown() {
+      const now = new Date();
+      const diff = endTime - now;
+      if (diff <= 0) {
+        countdownEl.textContent = "Offer expired!";
+        return;
+      }
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      countdownEl.textContent = `Offer ends in ${d}d ${h}h ${m}m ${s}s`;
+    }
+    setInterval(updateCountdown, 1000);
+
+    // ===== Ticket ID Generator =====
+    function generateTicketID() {
+      const id = "FW-" + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('ticket-id').textContent = id;
+      document.getElementById('ticket_id').value = id;
+      return id;
+    }
+
+    // ===== Form Submission =====
+    function handleSubmit(e) {
+      const id = generateTicketID();
+      document.getElementById('ticket-msg').style.display = 'block';
+      return true; // allow form submit
+    }
+  </script>
+</body>
+</html>
